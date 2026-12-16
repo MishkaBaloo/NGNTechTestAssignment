@@ -6,11 +6,27 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		4524260FF8D94FB38E0F71D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CE31697830D301F50085E7E5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE31697F30D301F50085E7E5;
+			remoteInfo = NGNTechTestAssignment;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		56CCEDA5534242F395FA3C02 /* NGNTechTestAssignmentUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NGNTechTestAssignmentUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE31698030D301F50085E7E5 /* NGNTechTestAssignment.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NGNTechTestAssignment.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		160925A5A68A492F8745DB02 /* NGNTechTestAssignmentUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NGNTechTestAssignmentUITests;
+			sourceTree = "<group>";
+		};
 		CE31698230D301F50085E7E5 /* NGNTechTestAssignment */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = NGNTechTestAssignment;
@@ -19,6 +35,11 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		C110B2AA938A48CF950E508E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
 		CE31697D30D301F50085E7E5 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
@@ -31,6 +52,7 @@
 			isa = PBXGroup;
 			children = (
 				CE31698230D301F50085E7E5 /* NGNTechTestAssignment */,
+				160925A5A68A492F8745DB02 /* NGNTechTestAssignmentUITests */,
 				CE31698130D301F50085E7E5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -38,6 +60,7 @@
 		CE31698130D301F50085E7E5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				56CCEDA5534242F395FA3C02 /* NGNTechTestAssignmentUITests.xctest */,
 				CE31698030D301F50085E7E5 /* NGNTechTestAssignment.app */,
 			);
 			name = Products;
@@ -46,6 +69,27 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		C9CC612619F44ED3994E681B /* NGNTechTestAssignmentUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FA1691D3D3D46259786A9D2 /* Build configuration list for PBXNativeTarget "NGNTechTestAssignmentUITests" */;
+			buildPhases = (
+				76A0A368435A4D438F0FFCB2 /* Sources */,
+				C110B2AA938A48CF950E508E /* Frameworks */,
+				8632183E40524D258AA39953 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A4EE2F82F2134422B4DE45F5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				160925A5A68A492F8745DB02 /* NGNTechTestAssignmentUITests */,
+			);
+			name = NGNTechTestAssignmentUITests;
+			productName = NGNTechTestAssignmentUITests;
+			productReference = 56CCEDA5534242F395FA3C02 /* NGNTechTestAssignmentUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		CE31697F30D301F50085E7E5 /* NGNTechTestAssignment */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = CE31698B30D301F60085E7E5 /* Build configuration list for PBXNativeTarget "NGNTechTestAssignment" */;
@@ -74,6 +118,10 @@
 				LastSwiftUpdateCheck = 2700;
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
+					C9CC612619F44ED3994E681B = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = CE31697F30D301F50085E7E5;
+					};
 					CE31697F30D301F50085E7E5 = {
 						CreatedOnToolsVersion = 27.0;
 					};
@@ -94,11 +142,17 @@
 			projectRoot = "";
 			targets = (
 				CE31697F30D301F50085E7E5 /* NGNTechTestAssignment */,
+				C9CC612619F44ED3994E681B /* NGNTechTestAssignmentUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		8632183E40524D258AA39953 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
 		CE31697E30D301F50085E7E5 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
@@ -107,6 +161,11 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		76A0A368435A4D438F0FFCB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
 		CE31697C30D301F50085E7E5 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
@@ -114,7 +173,41 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A4EE2F82F2134422B4DE45F5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE31697F30D301F50085E7E5 /* NGNTechTestAssignment */;
+			targetProxy = 4524260FF8D94FB38E0F71D2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		05947D50492046D3990D3922 /* Release configuration for PBXNativeTarget "NGNTechTestAssignmentUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.MykhailoTokmakov.NGNTechTestAssignmentUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = NGNTechTestAssignment;
+			};
+			name = Release;
+		};
+		1349700DC47C49AE9E9010B1 /* Debug configuration for PBXNativeTarget "NGNTechTestAssignmentUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.MykhailoTokmakov.NGNTechTestAssignmentUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = NGNTechTestAssignment;
+			};
+			name = Debug;
+		};
 		CE31698930D301F60085E7E5 /* Debug configuration for PBXProject "NGNTechTestAssignment" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -168,7 +261,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -226,7 +319,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -248,10 +341,10 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -268,7 +361,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
@@ -285,10 +378,10 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -305,7 +398,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
@@ -313,6 +406,14 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		6FA1691D3D3D46259786A9D2 /* Build configuration list for PBXNativeTarget "NGNTechTestAssignmentUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1349700DC47C49AE9E9010B1 /* Debug configuration for PBXNativeTarget "NGNTechTestAssignmentUITests" */,
+				05947D50492046D3990D3922 /* Release configuration for PBXNativeTarget "NGNTechTestAssignmentUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
 		CE31697B30D301F50085E7E5 /* Build configuration list for PBXProject "NGNTechTestAssignment" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

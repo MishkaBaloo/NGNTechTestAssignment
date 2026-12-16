@@ -11,7 +11,8 @@ import SwiftUI
 struct NGNTechTestAssignmentApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            PaywallView()
+                .preferredColorScheme(.light)
         }
     }
 }
